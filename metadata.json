@@ -1,0 +1,6 @@
+{
+  "name": "InkSpire Blogging Platform",
+  "description": "A feature-rich full-stack blogging platform with dynamic author feeds, drafting, markdown tools, and Gemini AI writing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
